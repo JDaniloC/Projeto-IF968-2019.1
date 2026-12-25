@@ -96,17 +96,17 @@ Download direto pelo botão verde **Clone or Download** ou abra o VSCode, pressi
 ###### Irá mostrar mostrar uma interface para listar/filtrar ou fazer/remover vários de uma vez. Não recebe parâmetros.
 
 ## Novidades
-- [x] *[Projeto](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_1.0/agenda.py) funcional.*
+- [x] *[Projeto](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/66c7af3692f21d6e57891068337771744e83239c/agenda.py) funcional.*
 
 - [x] *Filtragem dinâmica data/hora/prioridade... @Cont ou +Proj ou Cont/Proj.*
 
-- [x] *[README.md](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/README.md) atualizado!*
+- [x] *[README.md](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/29cefe4f945d70a178b278ca87eaf0e0308941b7/README.md) atualizado!*
 
 - [x] *Help adicionado aos comandos, e várias adições e modificações!*
 
-- [x] *Modularização da [datação](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/datacao.py) (ontem, hoje, amanhã, agora), [programa](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/programa.py) principal, e outros.*
+- [x] *Modularização da [datação](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/7bf0e1b8918a716abd245289bf0b84005599dec9/datacao.py) (ontem, hoje, amanhã, agora), [programa](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/e4757faee87297baf0142bd8cbf88facd1d310fe/programa.py) principal, e outros.*
 
-- [x] *Criação de uma [interface](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto-2.0/agenda.py) gráfica funcional, com [ícone](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/icone.ico) próprio.*
+- [x] *Criação de uma [interface](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/b2ae84bb6a035bbbadbcad94dfc9b52eee48fbaa/agenda.py) gráfica funcional, com [ícone](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/7bf0e1b8918a716abd245289bf0b84005599dec9/icone.ico) próprio.*
 
 - [x] *Correção de bugs na interface, datação, programa e afins.*
 
@@ -116,9 +116,9 @@ Download direto pelo botão verde **Clone or Download** ou abra o VSCode, pressi
 
 - [x] *Interface completamente compatível com linux.*
 
-- [x] *Enviando os dados por [e-mail!](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/imail.py)*
+- [x] *Enviando os dados por [e-mail!](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/91f2d5a947722f363520ecd874a62f597f696e40/imail.py)*
 
-- [x] *Compatibilidade com um bot no [Telegram!](https://github.com/Tiodonilo/Projeto-IF968-2019/blob/Projeto_3.0/online.py)*
+- [x] *Compatibilidade com um bot no [Telegram!](https://github.com/JDaniloC/Projeto-IF968-2019.1/blob/29cefe4f945d70a178b278ca87eaf0e0308941b7/online.py)*
 
 <p align="center">
 <image src=".github/new.gif">
