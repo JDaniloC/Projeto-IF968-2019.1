@@ -17,7 +17,7 @@
 ## Obtenção do Script
 
 ### Download
-Download direto pelo botão verde **Clone or Download** ou abra o VSCode, pressione Ctrl+Shift+P e digite *"Git clone"* e cole *https://github.com/Tiodonilo/Projeto-IF968-2019.git* para salvar em um repositório local.
+Download direto pelo botão verde **Clone or Download** ou abra o VSCode, pressione Ctrl+Shift+P e digite *"Git clone"* e cole *https://github.com/JDaniloC/Projeto-IF968-2019.1.git* para salvar em um repositório local.
 
 ### Instruções e Comandos
 
